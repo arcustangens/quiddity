@@ -10,5 +10,5 @@ Jako golem z brudnego śniegu, spalin i krwi bezdomnych zwierząt
 służę przechodniom za punkt odniesienia  
 Wschodni wiatr niesie zapowiedź przyszłych tragedii,  
 jak kulawa kobieta resztki godności w zbyt lichej reklamówce  
-Z konarów martwej olchy ścieka gdzieniegdzie smród nadziei  
+Z pustych bocianich gniazd ścieka gdzieniegdzie smród nadziei  
 Kiedy odejdę, delikatnie docisnę dwoma palcami szalkę zaśniedziałej wagi - w złą stronę
