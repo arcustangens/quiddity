@@ -12,10 +12,10 @@ Tęsknię za głupim, jakim był w młodości
 Odkrywca marny, który nic nie wiedział  
 Przyrodnik zdalny, teleskop miast lupy  
 Sportu amator, większość czasu siedział  
-Żeglarz wprawiony, wiedział gdzie szalupy
+Żeglarz wprawiony, wiedział, gdzie szalupy
 
 Nie ma wstydu w tym, że chęci miał mało  
-lub, że teraz już nic z nich nie zostało  
+lub że teraz już nic z nich nie zostało  
 Każdy skłonny rzec - przecież to nic złego  
 Ja wiem, że to nic nie znaczy dla niego
 

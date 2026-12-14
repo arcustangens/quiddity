@@ -12,7 +12,7 @@ kurczowo trzymając się twojego ramienia
 Jesteśmy jednak w domu, cisza brzęczy w uszach  
 nieprzerywana świergotem radioli  
 Ten spokój wręcz zachęca, by się wciąż nie ruszać  
-zwłaszcza, gdy każdy ruch zwykle mnie boli
+zwłaszcza gdy każdy ruch zwykle mnie boli
 
 O tej porze zazwyczaj chodzimy zapalić  
 powinność słuszna, tak jak bezzasadna  

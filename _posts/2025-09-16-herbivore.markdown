@@ -18,7 +18,7 @@ how much you fuckin' bore me
 Lions and fawns, we're all the same  
 Vivid fauna in a board game  
 Y'all are pawns, tryna act like kings  
-Boy it stings  
+Boy, it stings  
 But lose the hate, and make amends  
 'cause you and your animal friends  
 Are due for a checkmate  

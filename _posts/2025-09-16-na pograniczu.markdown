@@ -12,7 +12,7 @@ gdzie olchowy zagajnik graniczy z mgłą i wilgocią
 Są słowa, które padają wśród gruzów szkół, kościołów i urzędów,  
 gdy młodzi ludzie zaciskają ze strachu pięści  
 i biją w pierś swoją i cudzą;  
-gdy złudzenia kończą się szybciej, niż świeże powietrze
+gdy złudzenia kończą się szybciej niż świeże powietrze
 
 Bez słowa nastaje wieczór i w ciszy opada pył  
 na setki młodych, szczerych serc  
